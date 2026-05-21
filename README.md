@@ -153,6 +153,7 @@ Skills that ship with Claude Code or are maintained by Anthropic.
 
 ### Fullstack
 
+- [building-blog](https://github.com/BuildShipGrowRepeat/nextjs-sanity-blog-skill) - Adds an SEO-first, i18n-ready blog to a Next.js + Sanity site via a 40-question intake and one-page plan.
 - [crud-generator](https://github.com/anthropics/skills) - Generates complete CRUD operations across frontend, backend, and database layers with proper validation and error handling.
 - [auth-flow](https://github.com/anthropics/skills) - Implements authentication flows including OAuth 2.0, JWT, session management, MFA, and password reset.
 - [realtime-sync](https://github.com/anthropics/skills) - Adds real-time data synchronization using WebSockets, Server-Sent Events, or polling with conflict resolution.
